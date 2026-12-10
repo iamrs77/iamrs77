@@ -20,4 +20,8 @@
 
 ### Summary of my GitHub
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=iamrs77&show_icons=true&locale=en&layout=compact" alt="iamrs77" /></p>
+<p align="left">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=iamrs77&theme=default" alt="GitHub stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=iamrs77&theme=default" alt="Top languages by repo" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=iamrs77&theme=default" alt="Top languages by commit" />
+</p>
