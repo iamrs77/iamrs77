@@ -18,10 +18,3 @@
 <a href="https://www.linkedin.com/in/rohit-sharma-rsharma/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="rohit-sharma-411a20125" height="30" width="40" /></a>
 </p>
 
-### Summary of my GitHub
-
-<p align="left">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=iamrs77&theme=default" alt="GitHub stats" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=iamrs77&theme=default" alt="Top languages by repo" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=iamrs77&theme=default" alt="Top languages by commit" />
-</p>
